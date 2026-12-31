@@ -26,7 +26,7 @@ Your book collection as CSS book spines on a wooden shelf, with full add/edit/de
 
 ```mermaid
 flowchart LR
-    A[User] --> B[17 Virtual Bookshelf (Beginner)]
+    A[User] --> B["17 Virtual Bookshelf (Beginner)"]
     B --> C[Core Features]
     C --> D[Result]
 ```
